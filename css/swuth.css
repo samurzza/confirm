@@ -1,0 +1,44 @@
+.swith {
+    width: 56px;
+    height: 23px;
+    background-color: #ddd;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+
+    transition: all 0.5s ease;
+}
+
+
+
+.d {
+    background-color: hsl(174, 86%, 45%);
+}
+
+.t {
+    margin-left: 35px !important;
+}
+
+.w {
+    margin-right: 25px !important;
+}
+
+:root {
+    --on-off-size: 15px
+}
+
+
+
+
+.swith .off_on {
+    width: var(--on-off-size);
+    height: var(--on-off-size);
+    border-radius: 50%;
+    background-color: white;
+
+    align-self: center;
+    margin-left: 3px;
+
+    transition: all 0.2s ease;
+}
+

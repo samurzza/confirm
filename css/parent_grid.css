@@ -1,0 +1,77 @@
+* {
+    box-sizing: 0px;
+    margin: 0px;
+    padding: 0px;
+}
+
+.parent {
+    width: 1445px;
+    height: 800px;
+
+    display: grid;
+
+    grid-template-columns: repeat(7 , 1fr);
+
+    grid-template-rows: repeat(12, 1fr);
+
+    grid-template-areas: 
+    ". . . . . . ." 
+    ". . . . . . ." 
+    ". . . tetle tetle tetle ." 
+    ". . . . . . ."
+    ". . . . . . ." 
+    ". . . . . . ." 
+    ". . content content content content ."
+    ". . content content content content ."
+    ". . content content content content ."
+    ". . content content content content ."
+    ". . content content content content ."
+     ". . . . . . ." ;
+    }
+
+.content {
+    grid-area: content;
+}
+
+.title {
+    grid-area: tetle;
+    position: relative;
+
+        background-color: unset;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+
+            grid-template-areas: 
+            "h1 h1 h1"
+            ". p .";
+}
+
+h1 {
+    grid-area: h1;
+    color: hsl(227, 35%, 25%);
+}
+
+.title p {
+    grid-area: p;
+        width: 520px;
+}
+
+.titleImg {
+    position: absolute;
+    top: -35px;
+    right: 55%;
+}
+
+body {
+    background-image: url(/images/bg-pattern.svg);
+    background-repeat: no-repeat;
+}
+
+.salery span {
+    font-size: xxx-large;
+    font-weight: 800;
+}
+
+
+       
